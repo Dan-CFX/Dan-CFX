@@ -59,11 +59,11 @@ Always learning, building and working on something new.
 
 ## 📊 GitHub Statistics
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Dan-CFX&show_icons=true&theme=transparent&hide_border=true&include_all_commits=true)
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Dan-CFX&show_icons=true&theme=transparent&hide_border=true&include_all_commits=true&cache_seconds=86400)
 
-![Most Used Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Dan-CFX&layout=compact&theme=transparent&hide_border=true)
+![Most Used Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Dan-CFX&layout=compact&theme=transparent&hide_border=true&cache_seconds=86400)
 
-![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=Dan-CFX&theme=transparent&hide_border=true)
+![GitHub Streak](https://streak-stats.demolab.com/?user=Dan-CFX&theme=transparent&hide_border=true)
 
 ---
 
