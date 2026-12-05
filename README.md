@@ -51,10 +51,7 @@ Always learning, building and working on something new.
 
 ### 🎬 Video & Motion Design
 
-\<p align="left">
-&#x20; \<img src="[https://img.shields.io/badge/DaVinci_Resolve-233A51?style=for-the-badge&logo=davinciresolve&logoColor=white](https://img.shields.io/badge/DaVinci_Resolve-233A51?style=for-the-badge\&logo=davinciresolve\&logoColor=white)" />
-&#x20; \<img src="[https://img.shields.io/badge/After_Effects-9999FF?style=for-the-badge&logo=adobeaftereffects&logoColor=white](https://img.shields.io/badge/After_Effects-9999FF?style=for-the-badge\&logo=adobeaftereffects\&logoColor=white)" />
-\</p>
+\<p align="left">   \<img src="[https://img.shields.io/badge/DaVinci_Resolve-233A51?style=for-the-badge&logo=davinciresolve&logoColor=white](https://img.shields.io/badge/DaVinci_Resolve-233A51?style=for-the-badge\&logo=davinciresolve\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/After_Effects-9999FF?style=for-the-badge&logo=adobeaftereffects&logoColor=white](https://img.shields.io/badge/After_Effects-9999FF?style=for-the-badge\&logo=adobeaftereffects\&logoColor=white)" /> \</p>
 
 ### 💻 Development & Frameworks
 
@@ -62,10 +59,7 @@ Always learning, building and working on something new.
 
 ### 🔧 Version Control
 
-\<p align="left">
-&#x20; \<img src="[https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white](https://img.shields.io/badge/Git-F05032?style=for-the-badge\&logo=git\&logoColor=white)" />
-&#x20; \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" />
-\</p>
+\<p align="left">   \<img src="[https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white](https://img.shields.io/badge/Git-F05032?style=for-the-badge\&logo=git\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" /> \</p>
 
 ---
 
